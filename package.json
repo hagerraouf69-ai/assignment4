@@ -1,0 +1,19 @@
+{
+  "name": "assignment4-mysql-store-api",
+  "version": "1.0.0",
+  "description": "Assignment 4 - RESTful Store API using Node.js, Express.js and MySQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
